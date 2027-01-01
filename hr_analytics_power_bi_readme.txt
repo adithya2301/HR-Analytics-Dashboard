@@ -68,6 +68,10 @@ How to Use
 5. (Optional) Customize the report theme, KPIs, or filters to match your
    organization's branding and reporting needs.
 
+Screenshots
+-----------
+URL: (https://github.com/adithya2301/HR-Analytics-Dashboard/blob/main/Snapshot%20of%20HR%20Analytics%20Dashboard.png)
+
 Author
 ------
 Adithya Sheelvanth
